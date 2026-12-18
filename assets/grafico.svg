@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430"><rect width="760" height="430" fill="#070b14"/><text x="30" y="42" fill="#fff" font-size="24" font-weight="bold">ARA 1531 — Property Title Notebook</text>
+<text x="30" y="92" fill="#dbeafe" font-size="17">Updated registry record (matricula)</text><rect x="30" y="100" width="560.0" height="18" rx="9" fill="#34d399"/><text x="600.0" y="115" fill="#fff" font-size="16">ok</text>
+<text x="30" y="156" fill="#dbeafe" font-size="17">Negative lien certificate</text><rect x="30" y="164" width="8.0" height="18" rx="9" fill="#fbbf24"/><text x="48.0" y="179" fill="#fff" font-size="16">flag</text>
+<text x="30" y="220" fill="#dbeafe" font-size="17">Tax clearance certificate</text><rect x="30" y="228" width="560.0" height="18" rx="9" fill="#34d399"/><text x="600.0" y="243" fill="#fff" font-size="16">ok</text>
+<text x="30" y="284" fill="#dbeafe" font-size="17">Seller ID and marital status</text><rect x="30" y="292" width="560.0" height="18" rx="9" fill="#fbbf24"/><text x="600.0" y="307" fill="#fff" font-size="16">ok</text>
+<text x="30" y="348" fill="#dbeafe" font-size="17">Condominium debt statement</text><rect x="30" y="356" width="8.0" height="18" rx="9" fill="#34d399"/><text x="48.0" y="371" fill="#fff" font-size="16">missing</text>
+</svg>
